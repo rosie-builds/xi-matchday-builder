@@ -1,0 +1,82 @@
+[
+  {
+    "name": "fonts loaded",
+    "pass": true,
+    "extra": "{\"anton\":true,\"almarai\":true,\"kufi\":true}"
+  },
+  {
+    "name": "arabic RTL default",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "typed a player name + number from the pitch",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "photo uploaded and cropped to a circle",
+    "pass": true,
+    "extra": "data:image/jpeg;base64"
+  },
+  {
+    "name": "all eleven players named",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "dragged a player on the pitch",
+    "pass": true,
+    "extra": "70.0,47.0 -> 57.1,52.1"
+  },
+  {
+    "name": "drag did not open the editor",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "switched to 4-4-2, kept all 11 players",
+    "pass": true,
+    "extra": "p7 CM @ 61,46"
+  },
+  {
+    "name": "poster exported",
+    "pass": true,
+    "extra": "2160x2700 نجوم-المحلة-matchday.png"
+  },
+  {
+    "name": "squad list exported",
+    "pass": true,
+    "extra": "نجوم-المحلة-squad.png"
+  },
+  {
+    "name": "english switch",
+    "pass": true,
+    "extra": "{\"dir\":\"ltr\",\"title\":\"نجوم المحلة\",\"btn\":\"Export poster\"}"
+  },
+  {
+    "name": "squad saved locally and restored after reload",
+    "pass": true,
+    "extra": "{\"name\":\"نجوم المحلة\",\"rows\":11,\"formation\":\"4-4-2\"}"
+  },
+  {
+    "name": "created a second squad",
+    "pass": true,
+    "extra": "2"
+  },
+  {
+    "name": "mobile layout has no sideways scroll",
+    "pass": true,
+    "extra": "0px"
+  },
+  {
+    "name": "poster export works on a phone viewport (empty squad)",
+    "pass": true,
+    "extra": "2160x2700"
+  },
+  {
+    "name": "no console or page errors",
+    "pass": true,
+    "extra": ""
+  }
+]
